@@ -1,8 +1,8 @@
+import { skills } from "@/data";
+
 import Container from "@/components/ui/Container";
 import SectionTitle from "@/components/ui/SectionTitle";
 import SkillCard from "@/components/ui/SkillCard";
-
-import { skills } from "@/data";
 
 export default function Skills() {
   return (
@@ -13,14 +13,14 @@ export default function Skills() {
       <Container>
         <SectionTitle
           eyebrow="Technical Skills"
-          title="Technologies I Use"
-          description="A collection of programming languages, frameworks, and tools I use to build modern applications."
+          title="Technologies I Work With"
+          description="The programming languages, frameworks, and tools I use to design, build, and deploy modern software solutions."
         />
 
         {/* Programming Languages */}
 
-        <div className="mb-16">
-          <h3 className="mb-8 text-2xl font-bold text-green-700">
+        <div className="mt-20">
+          <h3 className="mb-8 text-3xl font-bold text-green-700">
             Programming Languages
           </h3>
 
@@ -36,9 +36,9 @@ export default function Skills() {
 
         {/* Frameworks */}
 
-        <div className="mb-16">
-          <h3 className="mb-8 text-2xl font-bold text-green-700">
-            Frameworks
+        <div className="mt-20">
+          <h3 className="mb-8 text-3xl font-bold text-green-700">
+            Frameworks & Libraries
           </h3>
 
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -53,9 +53,9 @@ export default function Skills() {
 
         {/* Tools */}
 
-        <div>
-          <h3 className="mb-8 text-2xl font-bold text-green-700">
-            Tools
+        <div className="mt-20">
+          <h3 className="mb-8 text-3xl font-bold text-green-700">
+            Tools & Platforms
           </h3>
 
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">

@@ -14,10 +14,10 @@ export default function FeaturedProjects() {
         <SectionTitle
           eyebrow="Featured Projects"
           title="Projects I'm Proud Of"
-          description="A selection of projects that demonstrate my experience in software development, artificial intelligence, and modern web technologies."
+          description="These projects represent my strongest work in software development, artificial intelligence, and modern web technologies."
         />
 
-        <div className="space-y-20">
+        <div className="mt-20 space-y-16">
           {projects.map((project, index) => (
             <ProjectCard
               key={project.id}

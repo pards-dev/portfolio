@@ -1,18 +1,40 @@
 export const personal = {
+  // ==========================================
+  // Basic Information
+  // ==========================================
+
   firstName: "Mark Lionnel",
+
   lastName: "Pardiñas",
+
   nickname: "Pards",
 
-  title: "Aspiring Software and Game Developer",
+  // ==========================================
+  // Career
+  // ==========================================
+
+  title: "Software Developer",
 
   subtitle:
-    "I build modern web applications, mobile applications, and AI-powered software with a focus on clean design and great user experience.",
+    "I develop modern web applications, AI-powered software, and mobile experiences that solve real-world problems through clean design and practical technology.",
+
+  // ==========================================
+  // Location
+  // ==========================================
 
   location: "Naga City, Camarines Sur, Philippines",
+
+  // ==========================================
+  // Contact
+  // ==========================================
 
   email: "your@email.com",
 
   phone: "",
+
+  // ==========================================
+  // Assets
+  // ==========================================
 
   profileImage: "/images/profile.jpg",
 
